@@ -1,0 +1,451 @@
+product_id,product_name,category,sub_category,unit_price,weight_kg,is_cod_eligible
+PROD_2000,Bedsheets - Model 100,Home & Kitchen,Bedsheets,4199,3.67,0
+PROD_2001,Men Casual Shirts - Model 101,Fashion & Apparel,Men Casual Shirts,2219,1.33,1
+PROD_2002,Bluetooth Speakers - Model 102,Electronics,Bluetooth Speakers,14109,0.3,1
+PROD_2003,Denim Jeans - Model 103,Fashion & Apparel,Denim Jeans,2009,1.0,1
+PROD_2004,Hair Serum - Model 104,Beauty & Personal Care,Hair Serum,1359,0.41,1
+PROD_2005,Women Kurtis - Model 105,Fashion & Apparel,Women Kurtis,1219,1.12,1
+PROD_2006,Women Kurtis - Model 106,Fashion & Apparel,Women Kurtis,1659,1.27,1
+PROD_2007,Sunscreen & Skincare - Model 107,Beauty & Personal Care,Sunscreen & Skincare,529,0.55,1
+PROD_2008,Face Wash - Model 108,Beauty & Personal Care,Face Wash,1089,0.21,1
+PROD_2009,Women Kurtis - Model 109,Fashion & Apparel,Women Kurtis,2449,0.92,1
+PROD_2010,Backpacks - Model 110,Fashion & Apparel,Backpacks,559,1.19,1
+PROD_2011,Storage Containers - Model 111,Home & Kitchen,Storage Containers,4529,1.69,1
+PROD_2012,Dry Fruits & Nuts - Model 112,Daily Groceries,Dry Fruits & Nuts,899,0.87,1
+PROD_2013,Denim Jeans - Model 113,Fashion & Apparel,Denim Jeans,3279,1.13,1
+PROD_2014,Backpacks - Model 114,Fashion & Apparel,Backpacks,1519,1.22,1
+PROD_2015,Men Casual Shirts - Model 115,Fashion & Apparel,Men Casual Shirts,1049,1.08,1
+PROD_2016,Power Banks - Model 116,Electronics,Power Banks,12259,2.08,1
+PROD_2017,Denim Jeans - Model 117,Fashion & Apparel,Denim Jeans,2719,1.1,1
+PROD_2018,Hair Serum - Model 118,Beauty & Personal Care,Hair Serum,489,0.12,1
+PROD_2019,Perfumes - Model 119,Beauty & Personal Care,Perfumes,269,0.19,1
+PROD_2020,Mixer Grinders - Model 120,Home & Kitchen,Mixer Grinders,3999,2.74,0
+PROD_2021,Wireless Earbuds - Model 121,Electronics,Wireless Earbuds,5779,0.76,1
+PROD_2022,Sunscreen & Skincare - Model 122,Beauty & Personal Care,Sunscreen & Skincare,519,0.16,1
+PROD_2023,Men Casual Shirts - Model 123,Fashion & Apparel,Men Casual Shirts,869,0.92,1
+PROD_2024,Men Casual Shirts - Model 124,Fashion & Apparel,Men Casual Shirts,3079,1.28,1
+PROD_2025,Air Fryers - Model 125,Home & Kitchen,Air Fryers,3699,2.41,1
+PROD_2026,Wireless Earbuds - Model 126,Electronics,Wireless Earbuds,12769,2.02,1
+PROD_2027,Men Casual Shirts - Model 127,Fashion & Apparel,Men Casual Shirts,589,0.9,1
+PROD_2028,Perfumes - Model 128,Beauty & Personal Care,Perfumes,449,0.49,1
+PROD_2029,Hair Serum - Model 129,Beauty & Personal Care,Hair Serum,299,0.28,1
+PROD_2030,Laptop Accessories - Model 130,Electronics,Laptop Accessories,3259,0.67,0
+PROD_2031,Wireless Earbuds - Model 131,Electronics,Wireless Earbuds,11299,0.52,0
+PROD_2032,Sunscreen & Skincare - Model 132,Beauty & Personal Care,Sunscreen & Skincare,299,0.48,1
+PROD_2033,Cold Pressed Oils - Model 133,Daily Groceries,Cold Pressed Oils,1099,2.26,1
+PROD_2034,Protein Snacks - Model 134,Daily Groceries,Protein Snacks,1359,2.09,1
+PROD_2035,Dry Fruits & Nuts - Model 135,Daily Groceries,Dry Fruits & Nuts,649,2.44,1
+PROD_2036,Denim Jeans - Model 136,Fashion & Apparel,Denim Jeans,929,0.86,1
+PROD_2037,Backpacks - Model 137,Fashion & Apparel,Backpacks,2249,0.76,1
+PROD_2038,Power Banks - Model 138,Electronics,Power Banks,8309,0.39,0
+PROD_2039,Men Casual Shirts - Model 139,Fashion & Apparel,Men Casual Shirts,2029,0.75,1
+PROD_2040,Backpacks - Model 140,Fashion & Apparel,Backpacks,2639,1.0,1
+PROD_2041,Sunscreen & Skincare - Model 141,Beauty & Personal Care,Sunscreen & Skincare,259,0.46,1
+PROD_2042,Women Kurtis - Model 142,Fashion & Apparel,Women Kurtis,1679,0.55,1
+PROD_2043,Running Shoes - Model 143,Fashion & Apparel,Running Shoes,2719,0.33,1
+PROD_2044,Perfumes - Model 144,Beauty & Personal Care,Perfumes,1869,0.31,1
+PROD_2045,Denim Jeans - Model 145,Fashion & Apparel,Denim Jeans,2619,0.99,1
+PROD_2046,Men Casual Shirts - Model 146,Fashion & Apparel,Men Casual Shirts,2599,0.96,1
+PROD_2047,Face Wash - Model 147,Beauty & Personal Care,Face Wash,1259,0.54,1
+PROD_2048,Power Banks - Model 148,Electronics,Power Banks,14389,0.84,0
+PROD_2049,Mixer Grinders - Model 149,Home & Kitchen,Mixer Grinders,4609,0.8,0
+PROD_2050,Tea & Coffee - Model 150,Daily Groceries,Tea & Coffee,1499,2.98,1
+PROD_2051,Hair Serum - Model 151,Beauty & Personal Care,Hair Serum,879,0.19,1
+PROD_2052,Sunscreen & Skincare - Model 152,Beauty & Personal Care,Sunscreen & Skincare,289,0.21,1
+PROD_2053,Backpacks - Model 153,Fashion & Apparel,Backpacks,959,1.05,1
+PROD_2054,Cold Pressed Oils - Model 154,Daily Groceries,Cold Pressed Oils,1459,2.38,1
+PROD_2055,Laptop Accessories - Model 155,Electronics,Laptop Accessories,2749,0.24,1
+PROD_2056,LED Lamps - Model 156,Home & Kitchen,LED Lamps,5199,2.09,0
+PROD_2057,Face Wash - Model 157,Beauty & Personal Care,Face Wash,1059,0.43,0
+PROD_2058,Storage Containers - Model 158,Home & Kitchen,Storage Containers,1619,3.16,1
+PROD_2059,Tea & Coffee - Model 159,Daily Groceries,Tea & Coffee,1379,1.94,1
+PROD_2060,Grooming Kits - Model 160,Beauty & Personal Care,Grooming Kits,259,0.72,1
+PROD_2061,Backpacks - Model 161,Fashion & Apparel,Backpacks,1069,0.67,1
+PROD_2062,Air Fryers - Model 162,Home & Kitchen,Air Fryers,4239,2.17,1
+PROD_2063,Bedsheets - Model 163,Home & Kitchen,Bedsheets,6259,0.71,0
+PROD_2064,Bedsheets - Model 164,Home & Kitchen,Bedsheets,5899,1.34,0
+PROD_2065,Mixer Grinders - Model 165,Home & Kitchen,Mixer Grinders,4969,2.39,1
+PROD_2066,LED Lamps - Model 166,Home & Kitchen,LED Lamps,609,4.29,1
+PROD_2067,Organic Staples - Model 167,Daily Groceries,Organic Staples,219,2.31,1
+PROD_2068,Sunscreen & Skincare - Model 168,Beauty & Personal Care,Sunscreen & Skincare,1279,0.48,1
+PROD_2069,Running Shoes - Model 169,Fashion & Apparel,Running Shoes,2649,0.84,0
+PROD_2070,Storage Containers - Model 170,Home & Kitchen,Storage Containers,2949,2.16,1
+PROD_2071,Bluetooth Speakers - Model 171,Electronics,Bluetooth Speakers,4939,1.36,1
+PROD_2072,Sunscreen & Skincare - Model 172,Beauty & Personal Care,Sunscreen & Skincare,1619,0.78,1
+PROD_2073,LED Lamps - Model 173,Home & Kitchen,LED Lamps,6429,1.26,1
+PROD_2074,Bluetooth Speakers - Model 174,Electronics,Bluetooth Speakers,13259,1.08,1
+PROD_2075,Denim Jeans - Model 175,Fashion & Apparel,Denim Jeans,3279,0.61,1
+PROD_2076,Men Casual Shirts - Model 176,Fashion & Apparel,Men Casual Shirts,2359,1.16,1
+PROD_2077,Men Casual Shirts - Model 177,Fashion & Apparel,Men Casual Shirts,1049,0.73,1
+PROD_2078,Face Wash - Model 178,Beauty & Personal Care,Face Wash,1709,0.34,1
+PROD_2079,Sunscreen & Skincare - Model 179,Beauty & Personal Care,Sunscreen & Skincare,1899,0.76,0
+PROD_2080,Air Fryers - Model 180,Home & Kitchen,Air Fryers,3219,3.25,1
+PROD_2081,Power Banks - Model 181,Electronics,Power Banks,7469,1.26,1
+PROD_2082,Women Kurtis - Model 182,Fashion & Apparel,Women Kurtis,1069,0.52,1
+PROD_2083,Bluetooth Speakers - Model 183,Electronics,Bluetooth Speakers,3239,2.08,1
+PROD_2084,Running Shoes - Model 184,Fashion & Apparel,Running Shoes,2729,0.81,1
+PROD_2085,Mixer Grinders - Model 185,Home & Kitchen,Mixer Grinders,3299,1.39,1
+PROD_2086,Wireless Earbuds - Model 186,Electronics,Wireless Earbuds,4999,2.05,1
+PROD_2087,Power Banks - Model 187,Electronics,Power Banks,3529,2.48,1
+PROD_2088,Backpacks - Model 188,Fashion & Apparel,Backpacks,2039,1.32,1
+PROD_2089,Mixer Grinders - Model 189,Home & Kitchen,Mixer Grinders,1969,2.81,1
+PROD_2090,Face Wash - Model 190,Beauty & Personal Care,Face Wash,559,0.53,1
+PROD_2091,Bedsheets - Model 191,Home & Kitchen,Bedsheets,5399,0.78,1
+PROD_2092,Bluetooth Speakers - Model 192,Electronics,Bluetooth Speakers,8629,0.25,1
+PROD_2093,Grooming Kits - Model 193,Beauty & Personal Care,Grooming Kits,1649,0.55,1
+PROD_2094,Backpacks - Model 194,Fashion & Apparel,Backpacks,2169,1.33,1
+PROD_2095,Dry Fruits & Nuts - Model 195,Daily Groceries,Dry Fruits & Nuts,1449,2.92,1
+PROD_2096,Bedsheets - Model 196,Home & Kitchen,Bedsheets,1679,3.27,1
+PROD_2097,Denim Jeans - Model 197,Fashion & Apparel,Denim Jeans,2839,0.51,1
+PROD_2098,Hair Serum - Model 198,Beauty & Personal Care,Hair Serum,849,0.79,1
+PROD_2099,Running Shoes - Model 199,Fashion & Apparel,Running Shoes,1409,0.41,1
+PROD_2100,Backpacks - Model 200,Fashion & Apparel,Backpacks,1449,0.74,1
+PROD_2101,Hair Serum - Model 201,Beauty & Personal Care,Hair Serum,579,0.6,1
+PROD_2102,Running Shoes - Model 202,Fashion & Apparel,Running Shoes,1819,0.37,1
+PROD_2103,Running Shoes - Model 203,Fashion & Apparel,Running Shoes,999,1.25,1
+PROD_2104,Men Casual Shirts - Model 204,Fashion & Apparel,Men Casual Shirts,499,1.33,1
+PROD_2105,Mixer Grinders - Model 205,Home & Kitchen,Mixer Grinders,4969,2.56,1
+PROD_2106,Tea & Coffee - Model 206,Daily Groceries,Tea & Coffee,1159,2.87,1
+PROD_2107,Women Kurtis - Model 207,Fashion & Apparel,Women Kurtis,2679,0.39,0
+PROD_2108,Laptop Accessories - Model 208,Electronics,Laptop Accessories,12799,2.2,1
+PROD_2109,Bluetooth Speakers - Model 209,Electronics,Bluetooth Speakers,8399,2.33,1
+PROD_2110,Men Casual Shirts - Model 210,Fashion & Apparel,Men Casual Shirts,549,1.38,1
+PROD_2111,Backpacks - Model 211,Fashion & Apparel,Backpacks,579,0.84,1
+PROD_2112,Wireless Earbuds - Model 212,Electronics,Wireless Earbuds,7259,1.43,1
+PROD_2113,Storage Containers - Model 213,Home & Kitchen,Storage Containers,4199,4.13,1
+PROD_2114,Sunscreen & Skincare - Model 214,Beauty & Personal Care,Sunscreen & Skincare,1189,0.71,0
+PROD_2115,Bluetooth Speakers - Model 215,Electronics,Bluetooth Speakers,3519,1.33,1
+PROD_2116,Smartwatches - Model 216,Electronics,Smartwatches,14109,1.84,1
+PROD_2117,Women Kurtis - Model 217,Fashion & Apparel,Women Kurtis,1959,0.7,1
+PROD_2118,Bluetooth Speakers - Model 218,Electronics,Bluetooth Speakers,3809,1.71,0
+PROD_2119,Face Wash - Model 219,Beauty & Personal Care,Face Wash,1739,0.57,1
+PROD_2120,Backpacks - Model 220,Fashion & Apparel,Backpacks,2939,0.56,1
+PROD_2121,Organic Staples - Model 221,Daily Groceries,Organic Staples,579,1.71,1
+PROD_2122,Denim Jeans - Model 222,Fashion & Apparel,Denim Jeans,709,0.59,1
+PROD_2123,Face Wash - Model 223,Beauty & Personal Care,Face Wash,419,0.35,1
+PROD_2124,Mixer Grinders - Model 224,Home & Kitchen,Mixer Grinders,5179,2.26,1
+PROD_2125,Men Casual Shirts - Model 225,Fashion & Apparel,Men Casual Shirts,1099,0.91,1
+PROD_2126,Face Wash - Model 226,Beauty & Personal Care,Face Wash,599,0.56,1
+PROD_2127,Laptop Accessories - Model 227,Electronics,Laptop Accessories,3409,1.69,1
+PROD_2128,Women Kurtis - Model 228,Fashion & Apparel,Women Kurtis,1519,1.33,1
+PROD_2129,Women Kurtis - Model 229,Fashion & Apparel,Women Kurtis,2079,1.03,1
+PROD_2130,Men Casual Shirts - Model 230,Fashion & Apparel,Men Casual Shirts,2569,0.84,1
+PROD_2131,Wireless Earbuds - Model 231,Electronics,Wireless Earbuds,11309,2.16,0
+PROD_2132,Running Shoes - Model 232,Fashion & Apparel,Running Shoes,2369,1.16,1
+PROD_2133,Dry Fruits & Nuts - Model 233,Daily Groceries,Dry Fruits & Nuts,239,1.67,1
+PROD_2134,Dry Fruits & Nuts - Model 234,Daily Groceries,Dry Fruits & Nuts,1009,1.35,1
+PROD_2135,Denim Jeans - Model 235,Fashion & Apparel,Denim Jeans,3349,0.43,1
+PROD_2136,Running Shoes - Model 236,Fashion & Apparel,Running Shoes,2389,0.52,1
+PROD_2137,Laptop Accessories - Model 237,Electronics,Laptop Accessories,14799,1.7,0
+PROD_2138,Wireless Earbuds - Model 238,Electronics,Wireless Earbuds,7139,2.45,1
+PROD_2139,Backpacks - Model 239,Fashion & Apparel,Backpacks,3079,1.15,1
+PROD_2140,LED Lamps - Model 240,Home & Kitchen,LED Lamps,2119,1.36,1
+PROD_2141,Men Casual Shirts - Model 241,Fashion & Apparel,Men Casual Shirts,2629,0.43,1
+PROD_2142,Power Banks - Model 242,Electronics,Power Banks,3289,0.61,0
+PROD_2143,Mixer Grinders - Model 243,Home & Kitchen,Mixer Grinders,619,0.87,1
+PROD_2144,Women Kurtis - Model 244,Fashion & Apparel,Women Kurtis,1009,0.33,1
+PROD_2145,Face Wash - Model 245,Beauty & Personal Care,Face Wash,1749,0.43,1
+PROD_2146,Denim Jeans - Model 246,Fashion & Apparel,Denim Jeans,1549,0.98,1
+PROD_2147,Grooming Kits - Model 247,Beauty & Personal Care,Grooming Kits,779,0.32,1
+PROD_2148,Cold Pressed Oils - Model 248,Daily Groceries,Cold Pressed Oils,739,2.56,1
+PROD_2149,Face Wash - Model 249,Beauty & Personal Care,Face Wash,1459,0.17,1
+PROD_2150,Hair Serum - Model 250,Beauty & Personal Care,Hair Serum,1059,0.66,1
+PROD_2151,Denim Jeans - Model 251,Fashion & Apparel,Denim Jeans,1709,1.28,1
+PROD_2152,Smartwatches - Model 252,Electronics,Smartwatches,14659,2.15,1
+PROD_2153,Backpacks - Model 253,Fashion & Apparel,Backpacks,2449,0.82,1
+PROD_2154,Dry Fruits & Nuts - Model 254,Daily Groceries,Dry Fruits & Nuts,559,2.24,1
+PROD_2155,Storage Containers - Model 255,Home & Kitchen,Storage Containers,1359,0.82,1
+PROD_2156,Perfumes - Model 256,Beauty & Personal Care,Perfumes,1749,0.33,1
+PROD_2157,Hair Serum - Model 257,Beauty & Personal Care,Hair Serum,1229,0.54,1
+PROD_2158,Hair Serum - Model 258,Beauty & Personal Care,Hair Serum,1609,0.3,1
+PROD_2159,Dry Fruits & Nuts - Model 259,Daily Groceries,Dry Fruits & Nuts,499,2.82,1
+PROD_2160,Women Kurtis - Model 260,Fashion & Apparel,Women Kurtis,3239,1.06,1
+PROD_2161,Protein Snacks - Model 261,Daily Groceries,Protein Snacks,709,2.73,1
+PROD_2162,LED Lamps - Model 262,Home & Kitchen,LED Lamps,2849,1.16,0
+PROD_2163,Power Banks - Model 263,Electronics,Power Banks,1329,1.44,0
+PROD_2164,Women Kurtis - Model 264,Fashion & Apparel,Women Kurtis,599,0.75,1
+PROD_2165,Backpacks - Model 265,Fashion & Apparel,Backpacks,3099,1.2,1
+PROD_2166,Laptop Accessories - Model 266,Electronics,Laptop Accessories,13649,0.76,1
+PROD_2167,Perfumes - Model 267,Beauty & Personal Care,Perfumes,459,0.71,1
+PROD_2168,Denim Jeans - Model 268,Fashion & Apparel,Denim Jeans,1669,0.77,1
+PROD_2169,Running Shoes - Model 269,Fashion & Apparel,Running Shoes,2209,0.66,1
+PROD_2170,Women Kurtis - Model 270,Fashion & Apparel,Women Kurtis,1049,1.2,1
+PROD_2171,Sunscreen & Skincare - Model 271,Beauty & Personal Care,Sunscreen & Skincare,659,0.63,1
+PROD_2172,Bedsheets - Model 272,Home & Kitchen,Bedsheets,3339,3.55,1
+PROD_2173,Storage Containers - Model 273,Home & Kitchen,Storage Containers,2429,2.35,1
+PROD_2174,Cold Pressed Oils - Model 274,Daily Groceries,Cold Pressed Oils,1069,1.32,1
+PROD_2175,Perfumes - Model 275,Beauty & Personal Care,Perfumes,1399,0.59,1
+PROD_2176,Face Wash - Model 276,Beauty & Personal Care,Face Wash,1889,0.66,1
+PROD_2177,Denim Jeans - Model 277,Fashion & Apparel,Denim Jeans,1289,0.64,1
+PROD_2178,Bedsheets - Model 278,Home & Kitchen,Bedsheets,1509,1.12,1
+PROD_2179,Men Casual Shirts - Model 279,Fashion & Apparel,Men Casual Shirts,959,1.38,1
+PROD_2180,Running Shoes - Model 280,Fashion & Apparel,Running Shoes,1299,1.01,1
+PROD_2181,Mixer Grinders - Model 281,Home & Kitchen,Mixer Grinders,859,3.72,1
+PROD_2182,Air Fryers - Model 282,Home & Kitchen,Air Fryers,5919,4.28,1
+PROD_2183,Denim Jeans - Model 283,Fashion & Apparel,Denim Jeans,2549,0.43,1
+PROD_2184,Wireless Earbuds - Model 284,Electronics,Wireless Earbuds,4159,0.21,0
+PROD_2185,Denim Jeans - Model 285,Fashion & Apparel,Denim Jeans,2619,1.13,1
+PROD_2186,Tea & Coffee - Model 286,Daily Groceries,Tea & Coffee,589,1.64,1
+PROD_2187,Bluetooth Speakers - Model 287,Electronics,Bluetooth Speakers,13529,1.92,1
+PROD_2188,Cold Pressed Oils - Model 288,Daily Groceries,Cold Pressed Oils,1289,2.66,1
+PROD_2189,Tea & Coffee - Model 289,Daily Groceries,Tea & Coffee,789,2.35,1
+PROD_2190,Mixer Grinders - Model 290,Home & Kitchen,Mixer Grinders,1799,2.15,1
+PROD_2191,Mixer Grinders - Model 291,Home & Kitchen,Mixer Grinders,2879,2.62,1
+PROD_2192,Dry Fruits & Nuts - Model 292,Daily Groceries,Dry Fruits & Nuts,1359,1.35,1
+PROD_2193,Women Kurtis - Model 293,Fashion & Apparel,Women Kurtis,2159,0.58,1
+PROD_2194,Bluetooth Speakers - Model 294,Electronics,Bluetooth Speakers,9999,1.42,1
+PROD_2195,Bedsheets - Model 295,Home & Kitchen,Bedsheets,3449,2.22,1
+PROD_2196,Power Banks - Model 296,Electronics,Power Banks,6859,1.12,0
+PROD_2197,Power Banks - Model 297,Electronics,Power Banks,7209,1.15,1
+PROD_2198,Laptop Accessories - Model 298,Electronics,Laptop Accessories,14669,1.73,0
+PROD_2199,Women Kurtis - Model 299,Fashion & Apparel,Women Kurtis,3389,0.95,1
+PROD_2200,Perfumes - Model 300,Beauty & Personal Care,Perfumes,1259,0.33,1
+PROD_2201,Smartwatches - Model 301,Electronics,Smartwatches,5269,1.19,0
+PROD_2202,Men Casual Shirts - Model 302,Fashion & Apparel,Men Casual Shirts,2039,1.16,1
+PROD_2203,Sunscreen & Skincare - Model 303,Beauty & Personal Care,Sunscreen & Skincare,349,0.65,1
+PROD_2204,Protein Snacks - Model 304,Daily Groceries,Protein Snacks,949,2.23,1
+PROD_2205,Denim Jeans - Model 305,Fashion & Apparel,Denim Jeans,3139,1.22,1
+PROD_2206,Running Shoes - Model 306,Fashion & Apparel,Running Shoes,1179,1.36,1
+PROD_2207,Denim Jeans - Model 307,Fashion & Apparel,Denim Jeans,3419,0.46,1
+PROD_2208,Tea & Coffee - Model 308,Daily Groceries,Tea & Coffee,1169,0.71,1
+PROD_2209,Running Shoes - Model 309,Fashion & Apparel,Running Shoes,1599,0.61,1
+PROD_2210,Laptop Accessories - Model 310,Electronics,Laptop Accessories,5939,0.71,1
+PROD_2211,Backpacks - Model 311,Fashion & Apparel,Backpacks,1579,0.47,1
+PROD_2212,Face Wash - Model 312,Beauty & Personal Care,Face Wash,1709,0.7,1
+PROD_2213,Backpacks - Model 313,Fashion & Apparel,Backpacks,2939,0.53,1
+PROD_2214,Air Fryers - Model 314,Home & Kitchen,Air Fryers,2579,0.88,0
+PROD_2215,Hair Serum - Model 315,Beauty & Personal Care,Hair Serum,579,0.7,1
+PROD_2216,Sunscreen & Skincare - Model 316,Beauty & Personal Care,Sunscreen & Skincare,639,0.2,1
+PROD_2217,Running Shoes - Model 317,Fashion & Apparel,Running Shoes,1449,0.79,1
+PROD_2218,Hair Serum - Model 318,Beauty & Personal Care,Hair Serum,1199,0.18,1
+PROD_2219,Face Wash - Model 319,Beauty & Personal Care,Face Wash,1749,0.12,1
+PROD_2220,Laptop Accessories - Model 320,Electronics,Laptop Accessories,13349,0.27,1
+PROD_2221,LED Lamps - Model 321,Home & Kitchen,LED Lamps,3539,2.75,1
+PROD_2222,Women Kurtis - Model 322,Fashion & Apparel,Women Kurtis,3159,0.47,1
+PROD_2223,Mixer Grinders - Model 323,Home & Kitchen,Mixer Grinders,5489,3.0,1
+PROD_2224,Power Banks - Model 324,Electronics,Power Banks,10889,1.36,0
+PROD_2225,Hair Serum - Model 325,Beauty & Personal Care,Hair Serum,469,0.63,1
+PROD_2226,Bluetooth Speakers - Model 326,Electronics,Bluetooth Speakers,10689,1.04,1
+PROD_2227,Laptop Accessories - Model 327,Electronics,Laptop Accessories,9979,0.49,1
+PROD_2228,Dry Fruits & Nuts - Model 328,Daily Groceries,Dry Fruits & Nuts,899,1.26,1
+PROD_2229,Running Shoes - Model 329,Fashion & Apparel,Running Shoes,1239,1.1,1
+PROD_2230,Sunscreen & Skincare - Model 330,Beauty & Personal Care,Sunscreen & Skincare,729,0.77,1
+PROD_2231,Tea & Coffee - Model 331,Daily Groceries,Tea & Coffee,1399,1.73,1
+PROD_2232,Sunscreen & Skincare - Model 332,Beauty & Personal Care,Sunscreen & Skincare,1839,0.43,1
+PROD_2233,Perfumes - Model 333,Beauty & Personal Care,Perfumes,1729,0.47,1
+PROD_2234,Women Kurtis - Model 334,Fashion & Apparel,Women Kurtis,2529,0.63,1
+PROD_2235,Smartwatches - Model 335,Electronics,Smartwatches,3499,1.49,1
+PROD_2236,Women Kurtis - Model 336,Fashion & Apparel,Women Kurtis,1209,0.55,1
+PROD_2237,Bedsheets - Model 337,Home & Kitchen,Bedsheets,4339,2.92,1
+PROD_2238,Running Shoes - Model 338,Fashion & Apparel,Running Shoes,1899,1.34,0
+PROD_2239,Smartwatches - Model 339,Electronics,Smartwatches,13419,1.0,1
+PROD_2240,Face Wash - Model 340,Beauty & Personal Care,Face Wash,1399,0.43,1
+PROD_2241,Running Shoes - Model 341,Fashion & Apparel,Running Shoes,3119,1.1,1
+PROD_2242,Organic Staples - Model 342,Daily Groceries,Organic Staples,689,1.69,1
+PROD_2243,Perfumes - Model 343,Beauty & Personal Care,Perfumes,709,0.52,1
+PROD_2244,Dry Fruits & Nuts - Model 344,Daily Groceries,Dry Fruits & Nuts,259,0.64,1
+PROD_2245,Bluetooth Speakers - Model 345,Electronics,Bluetooth Speakers,2129,1.55,0
+PROD_2246,Smartwatches - Model 346,Electronics,Smartwatches,14989,0.43,1
+PROD_2247,Women Kurtis - Model 347,Fashion & Apparel,Women Kurtis,1269,1.27,1
+PROD_2248,Dry Fruits & Nuts - Model 348,Daily Groceries,Dry Fruits & Nuts,409,0.48,1
+PROD_2249,Sunscreen & Skincare - Model 349,Beauty & Personal Care,Sunscreen & Skincare,1509,0.39,1
+PROD_2250,Dry Fruits & Nuts - Model 350,Daily Groceries,Dry Fruits & Nuts,1319,2.12,1
+PROD_2251,Laptop Accessories - Model 351,Electronics,Laptop Accessories,3119,1.16,1
+PROD_2252,Storage Containers - Model 352,Home & Kitchen,Storage Containers,3589,3.73,1
+PROD_2253,Face Wash - Model 353,Beauty & Personal Care,Face Wash,1819,0.75,1
+PROD_2254,Grooming Kits - Model 354,Beauty & Personal Care,Grooming Kits,379,0.18,1
+PROD_2255,Men Casual Shirts - Model 355,Fashion & Apparel,Men Casual Shirts,3399,0.32,1
+PROD_2256,Face Wash - Model 356,Beauty & Personal Care,Face Wash,839,0.19,1
+PROD_2257,Sunscreen & Skincare - Model 357,Beauty & Personal Care,Sunscreen & Skincare,1569,0.7,1
+PROD_2258,Backpacks - Model 358,Fashion & Apparel,Backpacks,1899,0.82,1
+PROD_2259,Smartwatches - Model 359,Electronics,Smartwatches,1829,1.48,0
+PROD_2260,Women Kurtis - Model 360,Fashion & Apparel,Women Kurtis,2259,1.15,1
+PROD_2261,Face Wash - Model 361,Beauty & Personal Care,Face Wash,959,0.64,1
+PROD_2262,Sunscreen & Skincare - Model 362,Beauty & Personal Care,Sunscreen & Skincare,629,0.38,1
+PROD_2263,Women Kurtis - Model 363,Fashion & Apparel,Women Kurtis,2799,1.18,1
+PROD_2264,Denim Jeans - Model 364,Fashion & Apparel,Denim Jeans,699,0.75,1
+PROD_2265,Women Kurtis - Model 365,Fashion & Apparel,Women Kurtis,1969,0.48,1
+PROD_2266,Women Kurtis - Model 366,Fashion & Apparel,Women Kurtis,1459,0.38,1
+PROD_2267,Grooming Kits - Model 367,Beauty & Personal Care,Grooming Kits,1419,0.71,1
+PROD_2268,Mixer Grinders - Model 368,Home & Kitchen,Mixer Grinders,1769,4.38,1
+PROD_2269,Cold Pressed Oils - Model 369,Daily Groceries,Cold Pressed Oils,829,0.61,1
+PROD_2270,Dry Fruits & Nuts - Model 370,Daily Groceries,Dry Fruits & Nuts,859,2.93,1
+PROD_2271,Bluetooth Speakers - Model 371,Electronics,Bluetooth Speakers,13729,0.69,0
+PROD_2272,Men Casual Shirts - Model 372,Fashion & Apparel,Men Casual Shirts,799,0.36,1
+PROD_2273,Air Fryers - Model 373,Home & Kitchen,Air Fryers,2599,4.31,1
+PROD_2274,Sunscreen & Skincare - Model 374,Beauty & Personal Care,Sunscreen & Skincare,529,0.57,1
+PROD_2275,Laptop Accessories - Model 375,Electronics,Laptop Accessories,3349,0.36,1
+PROD_2276,Face Wash - Model 376,Beauty & Personal Care,Face Wash,579,0.13,1
+PROD_2277,Denim Jeans - Model 377,Fashion & Apparel,Denim Jeans,939,0.45,1
+PROD_2278,Tea & Coffee - Model 378,Daily Groceries,Tea & Coffee,769,0.46,1
+PROD_2279,Protein Snacks - Model 379,Daily Groceries,Protein Snacks,399,2.6,1
+PROD_2280,Wireless Earbuds - Model 380,Electronics,Wireless Earbuds,2459,0.78,1
+PROD_2281,Bluetooth Speakers - Model 381,Electronics,Bluetooth Speakers,13669,0.84,1
+PROD_2282,Backpacks - Model 382,Fashion & Apparel,Backpacks,1009,0.84,1
+PROD_2283,Bluetooth Speakers - Model 383,Electronics,Bluetooth Speakers,11629,0.45,0
+PROD_2284,Laptop Accessories - Model 384,Electronics,Laptop Accessories,14359,0.84,1
+PROD_2285,Organic Staples - Model 385,Daily Groceries,Organic Staples,869,2.19,1
+PROD_2286,Air Fryers - Model 386,Home & Kitchen,Air Fryers,4459,1.12,1
+PROD_2287,Sunscreen & Skincare - Model 387,Beauty & Personal Care,Sunscreen & Skincare,539,0.64,1
+PROD_2288,Bedsheets - Model 388,Home & Kitchen,Bedsheets,6139,3.44,1
+PROD_2289,Women Kurtis - Model 389,Fashion & Apparel,Women Kurtis,589,0.47,1
+PROD_2290,Air Fryers - Model 390,Home & Kitchen,Air Fryers,1919,0.88,1
+PROD_2291,Sunscreen & Skincare - Model 391,Beauty & Personal Care,Sunscreen & Skincare,279,0.27,1
+PROD_2292,LED Lamps - Model 392,Home & Kitchen,LED Lamps,849,3.94,0
+PROD_2293,Men Casual Shirts - Model 393,Fashion & Apparel,Men Casual Shirts,1289,0.62,0
+PROD_2294,Mixer Grinders - Model 394,Home & Kitchen,Mixer Grinders,3159,2.86,1
+PROD_2295,Protein Snacks - Model 395,Daily Groceries,Protein Snacks,1239,0.53,1
+PROD_2296,Sunscreen & Skincare - Model 396,Beauty & Personal Care,Sunscreen & Skincare,1399,0.69,1
+PROD_2297,Backpacks - Model 397,Fashion & Apparel,Backpacks,2909,0.72,1
+PROD_2298,Cold Pressed Oils - Model 398,Daily Groceries,Cold Pressed Oils,1109,2.28,1
+PROD_2299,Laptop Accessories - Model 399,Electronics,Laptop Accessories,10799,0.51,1
+PROD_2300,Laptop Accessories - Model 400,Electronics,Laptop Accessories,6359,0.79,0
+PROD_2301,Wireless Earbuds - Model 401,Electronics,Wireless Earbuds,11209,1.59,0
+PROD_2302,Bedsheets - Model 402,Home & Kitchen,Bedsheets,2109,4.16,1
+PROD_2303,Storage Containers - Model 403,Home & Kitchen,Storage Containers,5339,2.25,1
+PROD_2304,Mixer Grinders - Model 404,Home & Kitchen,Mixer Grinders,1729,1.68,0
+PROD_2305,Denim Jeans - Model 405,Fashion & Apparel,Denim Jeans,2309,0.8,1
+PROD_2306,Protein Snacks - Model 406,Daily Groceries,Protein Snacks,249,1.92,1
+PROD_2307,Running Shoes - Model 407,Fashion & Apparel,Running Shoes,1009,0.44,1
+PROD_2308,Tea & Coffee - Model 408,Daily Groceries,Tea & Coffee,369,2.29,1
+PROD_2309,Organic Staples - Model 409,Daily Groceries,Organic Staples,909,0.68,1
+PROD_2310,Men Casual Shirts - Model 410,Fashion & Apparel,Men Casual Shirts,2309,1.29,1
+PROD_2311,Bluetooth Speakers - Model 411,Electronics,Bluetooth Speakers,8449,1.12,1
+PROD_2312,Wireless Earbuds - Model 412,Electronics,Wireless Earbuds,8409,2.13,1
+PROD_2313,Face Wash - Model 413,Beauty & Personal Care,Face Wash,1139,0.26,1
+PROD_2314,Bedsheets - Model 414,Home & Kitchen,Bedsheets,1809,4.26,0
+PROD_2315,Bluetooth Speakers - Model 415,Electronics,Bluetooth Speakers,8939,2.19,1
+PROD_2316,Running Shoes - Model 416,Fashion & Apparel,Running Shoes,579,1.07,1
+PROD_2317,Face Wash - Model 417,Beauty & Personal Care,Face Wash,1849,0.76,1
+PROD_2318,Running Shoes - Model 418,Fashion & Apparel,Running Shoes,609,0.57,1
+PROD_2319,Hair Serum - Model 419,Beauty & Personal Care,Hair Serum,1529,0.21,0
+PROD_2320,Sunscreen & Skincare - Model 420,Beauty & Personal Care,Sunscreen & Skincare,1659,0.44,1
+PROD_2321,Men Casual Shirts - Model 421,Fashion & Apparel,Men Casual Shirts,1669,0.35,1
+PROD_2322,Mixer Grinders - Model 422,Home & Kitchen,Mixer Grinders,6389,3.21,1
+PROD_2323,LED Lamps - Model 423,Home & Kitchen,LED Lamps,3139,3.76,1
+PROD_2324,Air Fryers - Model 424,Home & Kitchen,Air Fryers,6459,3.75,1
+PROD_2325,Wireless Earbuds - Model 425,Electronics,Wireless Earbuds,4069,0.65,1
+PROD_2326,Backpacks - Model 426,Fashion & Apparel,Backpacks,3369,0.31,1
+PROD_2327,Face Wash - Model 427,Beauty & Personal Care,Face Wash,1349,0.49,1
+PROD_2328,Running Shoes - Model 428,Fashion & Apparel,Running Shoes,1059,1.33,1
+PROD_2329,Air Fryers - Model 429,Home & Kitchen,Air Fryers,5479,0.64,1
+PROD_2330,Laptop Accessories - Model 430,Electronics,Laptop Accessories,3349,1.01,1
+PROD_2331,Power Banks - Model 431,Electronics,Power Banks,11719,0.88,1
+PROD_2332,Women Kurtis - Model 432,Fashion & Apparel,Women Kurtis,2669,0.52,1
+PROD_2333,Smartwatches - Model 433,Electronics,Smartwatches,10699,1.63,1
+PROD_2334,Bluetooth Speakers - Model 434,Electronics,Bluetooth Speakers,13919,0.65,1
+PROD_2335,Backpacks - Model 435,Fashion & Apparel,Backpacks,3399,1.35,1
+PROD_2336,Grooming Kits - Model 436,Beauty & Personal Care,Grooming Kits,1219,0.24,1
+PROD_2337,Perfumes - Model 437,Beauty & Personal Care,Perfumes,279,0.46,1
+PROD_2338,Wireless Earbuds - Model 438,Electronics,Wireless Earbuds,12539,1.49,1
+PROD_2339,Backpacks - Model 439,Fashion & Apparel,Backpacks,1219,0.34,1
+PROD_2340,Hair Serum - Model 440,Beauty & Personal Care,Hair Serum,799,0.22,1
+PROD_2341,Storage Containers - Model 441,Home & Kitchen,Storage Containers,1439,2.6,1
+PROD_2342,Bedsheets - Model 442,Home & Kitchen,Bedsheets,979,1.55,1
+PROD_2343,Hair Serum - Model 443,Beauty & Personal Care,Hair Serum,809,0.39,1
+PROD_2344,Hair Serum - Model 444,Beauty & Personal Care,Hair Serum,1369,0.43,1
+PROD_2345,Cold Pressed Oils - Model 445,Daily Groceries,Cold Pressed Oils,1039,0.85,1
+PROD_2346,Laptop Accessories - Model 446,Electronics,Laptop Accessories,4409,0.52,1
+PROD_2347,Laptop Accessories - Model 447,Electronics,Laptop Accessories,6539,0.44,1
+PROD_2348,Backpacks - Model 448,Fashion & Apparel,Backpacks,2819,0.96,1
+PROD_2349,Hair Serum - Model 449,Beauty & Personal Care,Hair Serum,589,0.24,1
+PROD_2350,Wireless Earbuds - Model 450,Electronics,Wireless Earbuds,3079,0.64,1
+PROD_2351,Women Kurtis - Model 451,Fashion & Apparel,Women Kurtis,2699,1.13,1
+PROD_2352,Bluetooth Speakers - Model 452,Electronics,Bluetooth Speakers,7749,0.25,0
+PROD_2353,Perfumes - Model 453,Beauty & Personal Care,Perfumes,1619,0.31,1
+PROD_2354,Running Shoes - Model 454,Fashion & Apparel,Running Shoes,619,0.83,1
+PROD_2355,Tea & Coffee - Model 455,Daily Groceries,Tea & Coffee,1309,2.83,1
+PROD_2356,Bluetooth Speakers - Model 456,Electronics,Bluetooth Speakers,6479,1.47,1
+PROD_2357,Air Fryers - Model 457,Home & Kitchen,Air Fryers,6279,0.7,0
+PROD_2358,Men Casual Shirts - Model 458,Fashion & Apparel,Men Casual Shirts,1059,0.34,1
+PROD_2359,Tea & Coffee - Model 459,Daily Groceries,Tea & Coffee,509,1.96,1
+PROD_2360,Air Fryers - Model 460,Home & Kitchen,Air Fryers,6749,1.82,0
+PROD_2361,Running Shoes - Model 461,Fashion & Apparel,Running Shoes,659,0.66,1
+PROD_2362,Smartwatches - Model 462,Electronics,Smartwatches,13039,1.75,0
+PROD_2363,LED Lamps - Model 463,Home & Kitchen,LED Lamps,5389,2.47,1
+PROD_2364,Backpacks - Model 464,Fashion & Apparel,Backpacks,2699,1.28,1
+PROD_2365,Protein Snacks - Model 465,Daily Groceries,Protein Snacks,489,2.15,1
+PROD_2366,Wireless Earbuds - Model 466,Electronics,Wireless Earbuds,3119,0.59,1
+PROD_2367,Running Shoes - Model 467,Fashion & Apparel,Running Shoes,859,1.26,1
+PROD_2368,Wireless Earbuds - Model 468,Electronics,Wireless Earbuds,6509,0.52,1
+PROD_2369,Running Shoes - Model 469,Fashion & Apparel,Running Shoes,2859,0.58,0
+PROD_2370,Hair Serum - Model 470,Beauty & Personal Care,Hair Serum,1539,0.58,1
+PROD_2371,Grooming Kits - Model 471,Beauty & Personal Care,Grooming Kits,559,0.79,1
+PROD_2372,Storage Containers - Model 472,Home & Kitchen,Storage Containers,2769,3.1,1
+PROD_2373,Storage Containers - Model 473,Home & Kitchen,Storage Containers,5899,0.89,1
+PROD_2374,Bluetooth Speakers - Model 474,Electronics,Bluetooth Speakers,2259,1.75,1
+PROD_2375,Air Fryers - Model 475,Home & Kitchen,Air Fryers,2739,1.76,0
+PROD_2376,Backpacks - Model 476,Fashion & Apparel,Backpacks,2929,1.1,1
+PROD_2377,Wireless Earbuds - Model 477,Electronics,Wireless Earbuds,1639,1.93,1
+PROD_2378,Men Casual Shirts - Model 478,Fashion & Apparel,Men Casual Shirts,1569,0.64,0
+PROD_2379,Cold Pressed Oils - Model 479,Daily Groceries,Cold Pressed Oils,899,2.6,1
+PROD_2380,Grooming Kits - Model 480,Beauty & Personal Care,Grooming Kits,929,0.61,1
+PROD_2381,Sunscreen & Skincare - Model 481,Beauty & Personal Care,Sunscreen & Skincare,509,0.71,1
+PROD_2382,Sunscreen & Skincare - Model 482,Beauty & Personal Care,Sunscreen & Skincare,589,0.26,1
+PROD_2383,Women Kurtis - Model 483,Fashion & Apparel,Women Kurtis,2139,1.21,1
+PROD_2384,Men Casual Shirts - Model 484,Fashion & Apparel,Men Casual Shirts,579,1.38,1
+PROD_2385,Laptop Accessories - Model 485,Electronics,Laptop Accessories,3989,1.47,1
+PROD_2386,Women Kurtis - Model 486,Fashion & Apparel,Women Kurtis,1709,0.56,1
+PROD_2387,Perfumes - Model 487,Beauty & Personal Care,Perfumes,1019,0.49,1
+PROD_2388,Grooming Kits - Model 488,Beauty & Personal Care,Grooming Kits,289,0.21,1
+PROD_2389,Bluetooth Speakers - Model 489,Electronics,Bluetooth Speakers,14419,1.48,1
+PROD_2390,Backpacks - Model 490,Fashion & Apparel,Backpacks,3329,1.33,1
+PROD_2391,Men Casual Shirts - Model 491,Fashion & Apparel,Men Casual Shirts,3169,0.8,1
+PROD_2392,Sunscreen & Skincare - Model 492,Beauty & Personal Care,Sunscreen & Skincare,1639,0.68,1
+PROD_2393,Storage Containers - Model 493,Home & Kitchen,Storage Containers,2259,2.87,0
+PROD_2394,Hair Serum - Model 494,Beauty & Personal Care,Hair Serum,1829,0.4,1
+PROD_2395,Grooming Kits - Model 495,Beauty & Personal Care,Grooming Kits,779,0.69,1
+PROD_2396,Men Casual Shirts - Model 496,Fashion & Apparel,Men Casual Shirts,719,0.75,1
+PROD_2397,Mixer Grinders - Model 497,Home & Kitchen,Mixer Grinders,1139,3.66,1
+PROD_2398,Bedsheets - Model 498,Home & Kitchen,Bedsheets,6639,3.94,1
+PROD_2399,Wireless Earbuds - Model 499,Electronics,Wireless Earbuds,8059,2.29,0
+PROD_2400,Hair Serum - Model 500,Beauty & Personal Care,Hair Serum,899,0.47,0
+PROD_2401,Cold Pressed Oils - Model 501,Daily Groceries,Cold Pressed Oils,929,2.62,1
+PROD_2402,Running Shoes - Model 502,Fashion & Apparel,Running Shoes,1559,0.35,1
+PROD_2403,Tea & Coffee - Model 503,Daily Groceries,Tea & Coffee,249,0.62,1
+PROD_2404,Power Banks - Model 504,Electronics,Power Banks,9309,0.78,0
+PROD_2405,Sunscreen & Skincare - Model 505,Beauty & Personal Care,Sunscreen & Skincare,849,0.7,1
+PROD_2406,Denim Jeans - Model 506,Fashion & Apparel,Denim Jeans,3489,0.85,1
+PROD_2407,Backpacks - Model 507,Fashion & Apparel,Backpacks,2019,1.24,1
+PROD_2408,Organic Staples - Model 508,Daily Groceries,Organic Staples,739,0.8,1
+PROD_2409,Women Kurtis - Model 509,Fashion & Apparel,Women Kurtis,2029,0.32,1
+PROD_2410,Bluetooth Speakers - Model 510,Electronics,Bluetooth Speakers,14429,1.16,1
+PROD_2411,Face Wash - Model 511,Beauty & Personal Care,Face Wash,1689,0.57,0
+PROD_2412,Dry Fruits & Nuts - Model 512,Daily Groceries,Dry Fruits & Nuts,299,0.74,1
+PROD_2413,Bluetooth Speakers - Model 513,Electronics,Bluetooth Speakers,11259,1.31,1
+PROD_2414,Denim Jeans - Model 514,Fashion & Apparel,Denim Jeans,3239,1.35,1
+PROD_2415,Denim Jeans - Model 515,Fashion & Apparel,Denim Jeans,1019,0.77,1
+PROD_2416,LED Lamps - Model 516,Home & Kitchen,LED Lamps,3249,3.24,1
+PROD_2417,Women Kurtis - Model 517,Fashion & Apparel,Women Kurtis,1999,0.33,1
+PROD_2418,Backpacks - Model 518,Fashion & Apparel,Backpacks,1759,0.34,1
+PROD_2419,Women Kurtis - Model 519,Fashion & Apparel,Women Kurtis,2529,0.96,1
+PROD_2420,Backpacks - Model 520,Fashion & Apparel,Backpacks,2909,0.36,1
+PROD_2421,Running Shoes - Model 521,Fashion & Apparel,Running Shoes,2099,1.1,1
+PROD_2422,Tea & Coffee - Model 522,Daily Groceries,Tea & Coffee,239,2.02,1
+PROD_2423,Air Fryers - Model 523,Home & Kitchen,Air Fryers,779,2.33,1
+PROD_2424,Dry Fruits & Nuts - Model 524,Daily Groceries,Dry Fruits & Nuts,559,0.97,1
+PROD_2425,Women Kurtis - Model 525,Fashion & Apparel,Women Kurtis,1769,1.21,1
+PROD_2426,Power Banks - Model 526,Electronics,Power Banks,1479,0.96,0
+PROD_2427,Laptop Accessories - Model 527,Electronics,Laptop Accessories,11839,1.03,1
+PROD_2428,Men Casual Shirts - Model 528,Fashion & Apparel,Men Casual Shirts,1809,1.16,1
+PROD_2429,Organic Staples - Model 529,Daily Groceries,Organic Staples,989,1.15,1
+PROD_2430,Protein Snacks - Model 530,Daily Groceries,Protein Snacks,1419,0.69,1
+PROD_2431,Bedsheets - Model 531,Home & Kitchen,Bedsheets,5819,3.15,0
+PROD_2432,Running Shoes - Model 532,Fashion & Apparel,Running Shoes,2119,0.93,1
+PROD_2433,Perfumes - Model 533,Beauty & Personal Care,Perfumes,1179,0.14,1
+PROD_2434,Hair Serum - Model 534,Beauty & Personal Care,Hair Serum,1009,0.79,1
+PROD_2435,Storage Containers - Model 535,Home & Kitchen,Storage Containers,6029,3.65,1
+PROD_2436,Face Wash - Model 536,Beauty & Personal Care,Face Wash,1359,0.46,1
+PROD_2437,Backpacks - Model 537,Fashion & Apparel,Backpacks,759,0.53,1
+PROD_2438,Smartwatches - Model 538,Electronics,Smartwatches,5989,1.93,1
+PROD_2439,Storage Containers - Model 539,Home & Kitchen,Storage Containers,2669,3.27,0
+PROD_2440,Sunscreen & Skincare - Model 540,Beauty & Personal Care,Sunscreen & Skincare,299,0.65,1
+PROD_2441,Hair Serum - Model 541,Beauty & Personal Care,Hair Serum,1159,0.63,1
+PROD_2442,Cold Pressed Oils - Model 542,Daily Groceries,Cold Pressed Oils,1379,2.18,1
+PROD_2443,Perfumes - Model 543,Beauty & Personal Care,Perfumes,1469,0.39,1
+PROD_2444,Backpacks - Model 544,Fashion & Apparel,Backpacks,1929,0.36,1
+PROD_2445,Men Casual Shirts - Model 545,Fashion & Apparel,Men Casual Shirts,1759,0.32,1
+PROD_2446,Wireless Earbuds - Model 546,Electronics,Wireless Earbuds,6419,0.86,1
+PROD_2447,Wireless Earbuds - Model 547,Electronics,Wireless Earbuds,3539,1.85,1
+PROD_2448,Power Banks - Model 548,Electronics,Power Banks,9259,2.29,1
+PROD_2449,Denim Jeans - Model 549,Fashion & Apparel,Denim Jeans,599,1.07,0
